@@ -272,3 +272,20 @@ html[dir=ltr].js-motion .journey::before{transform-origin:left center}
 html[dir=rtl] .js-motion .fde-steps li,html[dir=rtl].js-motion .fde-steps li{background-position:top right}
 .js-motion .fde-steps.in li{background-size:100% 1px}
 @media (max-width:760px){.js-motion .journey::before{transform:scaleY(0);transform-origin:center top}}
+
+/* ---------- SI Park: الهوية المعتمدة (25 نوفمبر 2026) — فيروزي ليلي 60٪ · ضبابي 30٪ · برتقالي 10٪ ---------- */
+.sipark{--sp-night:#0D3B3E;--sp-night-2:#134A4E;--sp-mist:#CCE9E6;--sp-orange:#FF6B1A;--sp-line:rgba(204,233,230,.22);background:var(--sp-night)}
+.sipark .sp-logo{display:block;height:84px;width:auto;margin-inline-start:-10px}
+.sipark .sp-name small{color:var(--sp-mist)}
+.sipark .sp-head p,.sipark .step p,.sipark .feats p,.sipark .pricing p{color:rgba(204,233,230,.86)}
+.sipark .journey::before{background:repeating-linear-gradient(90deg,var(--sp-mist) 0 14px,transparent 14px 24px);opacity:.55}
+.sipark .step .n{background:var(--sp-night);border:2px solid var(--sp-mist);color:var(--sp-mist)}
+.sipark .step:last-child .n{border-color:var(--sp-orange)}
+.sipark .pricing{border-color:var(--sp-line);background:rgba(6,30,32,.45)}
+.sipark .price-row div{border-color:var(--sp-line)}
+.sipark .price-row small{color:rgba(204,233,230,.72)}
+.sipark .feats li{background:var(--sp-night-2)}
+@media (max-width:760px){.sipark .journey::before{background:repeating-linear-gradient(180deg,var(--sp-mist) 0 14px,transparent 14px 24px)}}
+.f-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}
+@media (max-width:960px){.f-grid{grid-template-columns:1fr 1fr}.f-brand{grid-column:1/-1}}
+@media (max-width:560px){.f-grid{grid-template-columns:1fr}}
