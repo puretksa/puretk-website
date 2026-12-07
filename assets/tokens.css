@@ -1,0 +1,35 @@
+@font-face { font-family: "Alexandria"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/alexandria-arabic-400-normal.woff2") format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F; }
+@font-face { font-family: "Alexandria"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/alexandria-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+2190-21FF; }
+@font-face { font-family: "Alexandria"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/alexandria-arabic-700-normal.woff2") format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F; }
+@font-face { font-family: "Alexandria"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/alexandria-latin-700-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+2190-21FF; }
+@font-face { font-family: "Readex Pro"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/readex-pro-arabic-400-normal.woff2") format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F; }
+@font-face { font-family: "Readex Pro"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/readex-pro-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+2190-21FF; }
+@font-face { font-family: "Readex Pro"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/readex-pro-arabic-700-normal.woff2") format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F; }
+@font-face { font-family: "Readex Pro"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/readex-pro-latin-700-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+2190-21FF; }
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: oklch(22.9% 0.077 261.3); --color-paper-2: oklch(18.9% 0.06 261); --color-paper-3: oklch(28% 0.098 262);
+  --color-ink: oklch(97% 0.008 262); --color-ink-2: oklch(85% 0.035 263); --color-muted: oklch(74% 0.045 263);
+  --color-rule: oklch(38% 0.085 262);
+  --color-accent: oklch(54.6% 0.251 262.5); --color-accent-ink: oklch(98.5% 0.006 262); --color-focus: oklch(73.8% 0.134 264.2);
+  --color-signal: oklch(73.8% 0.134 264.2); --color-accent-hover: oklch(48% 0.235 262.5); --color-shade: oklch(12% 0.04 261);
+  --color-sp-mist: oklch(91.2% 0.031 189); --color-sp-mist-2: oklch(86.5% 0.038 190); --color-sp-night: oklch(32.4% 0.048 201.4); --color-sp-night-2: oklch(37.6% 0.056 202.1);
+  --color-sp-ink: oklch(21.7% 0.03 202.7); --color-sp-ink-2: oklch(34% 0.04 202); --color-sp-orange: oklch(70.3% 0.198 43.4); --color-sp-rule: oklch(76% 0.04 195); --color-sp-mist-ink: oklch(91.2% 0.031 189);
+  --color-plate: oklch(98.5% 0.003 262); --color-plate-ink: oklch(18% 0.01 262); --color-plate-strip: oklch(94.5% 0.01 255); --color-wa: oklch(64% 0.17 150); --color-wa-ink: oklch(99% 0.005 150);
+  --world-gate-dark: #082A2C; --world-gate-mid: #0D3B3E; --world-gate-light: #CCE9E6; --world-gate-accent: #FF6B1A;
+  --world-drivers-dark: #061E20; --world-drivers-mid: #0E3438; --world-drivers-light: #E8F4F2; --world-drivers-accent: #FF8A47;
+  --world-owners-dark: #DDEFEC; --world-owners-mid: #C6E6E2; --world-owners-light: #0A3033; --world-owners-accent: #B8440A;
+  --world-orgs-dark: #123F42; --world-orgs-mid: #1B5357; --world-orgs-light: #E8F4F2; --world-orgs-accent: #FF8A47;
+  --color-read-paper: oklch(97.5% 0.007 260.7); --color-read-card: oklch(99.5% 0.003 262); --color-read-well: oklch(95% 0.012 262); --color-read-ink: oklch(22% 0.03 262); --color-read-ink-2: oklch(40% 0.03 262); --color-read-muted: oklch(46% 0.03 262); --color-read-rule: oklch(90% 0.012 262);
+  --font-display: "Alexandria", ui-sans-serif, system-ui, sans-serif; --font-body: "Alexandria", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body); --font-product: "Readex Pro", ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 14px; --radius-inner: 8px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none; --shadow-lift: 0 1px 2px oklch(12% 0.04 261 / 0.4);
+  --tracking-display: 0;
+}
