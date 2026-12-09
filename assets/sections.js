@@ -124,6 +124,23 @@
   G.registerPlugin(ST);
   var mm = G.matchMedia();
 
+  /* keep the pinned scene in step with the page: if anything above it changes height after load
+     (web fonts arriving, images, a world with a longer title), measure the triggers again */
+  var refreshSoon = (function () { var t; return function () { clearTimeout(t); t = setTimeout(function () { ST.refresh(); }, 200); }; })();
+  window.addEventListener('load', refreshSoon);
+  if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(refreshSoon);
+  if ('ResizeObserver' in window) {
+    var heroEl = $('.worlds'), spHead = $('.sp-head'), sizes = [];
+    [heroEl, spHead].forEach(function (el, i) {
+      if (!el) return;
+      new ResizeObserver(function (en) {
+        var h = Math.round(en[0].contentRect.height);
+        if (sizes[i] !== undefined && Math.abs(h - sizes[i]) > 2) refreshSoon();
+        sizes[i] = h;
+      }).observe(el);
+    });
+  }
+
   /* desktop: pinned, scroll scrubs the story */
   if (gate && body && fold) mm.add('(min-width: 60.01rem)', function () {
     gate.classList.add('is-scene');
